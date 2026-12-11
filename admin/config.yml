@@ -1,0 +1,36 @@
+# IMPORTANT : remplace OWNER/REPOSITORY par le compte et le dépôt GitHub exacts.
+backend:
+  name: github
+  repo: OWNER/REPOSITORY
+  branch: main
+  site_domain: YOUR-NETLIFY-SITE.netlify.app
+media_folder: "img"
+public_folder: "/img"
+locale: "fr"
+collections:
+  - name: "portfolio"
+    label: "Portfolio et vidéos"
+    files:
+      - name: "contenus"
+        label: "Mes créations"
+        file: "content/portfolio.json"
+        format: "json"
+        fields:
+          - label: "Affiches et créations"
+            name: "projects"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.category}}"
+            fields:
+              - {label: "Titre", name: "title", widget: "string"}
+              - {label: "Catégorie", name: "category", widget: "select", options: ["Affiches", "Santé", "Commerce", "Portraits", "Identité", "Autres"]}
+              - {label: "Image", name: "image", widget: "image"}
+              - {label: "Texte alternatif", name: "alt", widget: "string", required: false}
+          - label: "Vidéos Motion Design"
+            name: "videos"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - {label: "Titre", name: "title", widget: "string"}
+              - {label: "Fichier vidéo", name: "video", widget: "file", media_folder: "/videos", public_folder: "/videos", media_library: {config: {max_file_size: 50000000}}}
+              - {label: "Image d'aperçu", name: "poster", widget: "image", required: false}
+              - {label: "Description", name: "alt", widget: "string", required: false}

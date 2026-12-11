@@ -1,0 +1,96 @@
+{
+  "projects": [
+    {
+      "title": "Marathon de prière",
+      "category": "Affiches",
+      "image": "img/marathon-de-priere.jpg",
+      "alt": "Affiche : marathon de prière, édition décembre, C.E. Évangile de Paix"
+    },
+    {
+      "title": "Semaine de Pentecôte",
+      "category": "Affiches",
+      "image": "img/semaine-de-pentecote.jpg",
+      "alt": "Affiche : semaine de Pentecôte, Centre Évangélique La Parole Éternelle"
+    },
+    {
+      "title": "Quand le feu arrête les contestations",
+      "category": "Affiches",
+      "image": "img/quand-le-feu-arrete-les-contestations.jpg",
+      "alt": "Affiche : conférence de la Mission Évangélique et Prophétique pour le Réveil"
+    },
+    {
+      "title": "Culte Jeunesse",
+      "category": "Affiches",
+      "image": "img/culte-jeunesse.jpg",
+      "alt": "Affiche : culte Jeunesse, Jeunesse La Source"
+    },
+    {
+      "title": "Octobre Rose",
+      "category": "Santé",
+      "image": "img/octobre-rose.jpg",
+      "alt": "Affiche : campagne Octobre Rose, Centre de Diagnostic Moderne La Promesse"
+    },
+    {
+      "title": "Portes ouvertes",
+      "category": "Santé",
+      "image": "img/portes-ouvertes.jpg",
+      "alt": "Visuel : portes ouvertes en ophtalmologie et dentisterie, Centre La Promesse"
+    },
+    {
+      "title": "Services du centre",
+      "category": "Santé",
+      "image": "img/services-du-centre.jpg",
+      "alt": "Visuel : services du Centre de Diagnostic Moderne La Promesse"
+    },
+    {
+      "title": "Menu week-end barbecue",
+      "category": "Commerce",
+      "image": "img/menu-barbecue.jpg",
+      "alt": "Flyer : menu week-end barbecue et cuisine congolaise"
+    },
+    {
+      "title": "Sublime Service",
+      "category": "Commerce",
+      "image": "img/sublime-service.jpg",
+      "alt": "Visuel publicitaire : Sublime Service, fiabilité, rapidité, sécurité"
+    },
+    {
+      "title": "Portrait, éclaboussures",
+      "category": "Portraits",
+      "image": "img/portrait-eclaboussures.jpg",
+      "alt": "Portrait numérique avec effet d’éclaboussures"
+    },
+    {
+      "title": "Portrait d’Anita",
+      "category": "Portraits",
+      "image": "img/portrait-anita.jpg",
+      "alt": "Portrait d’Anita avec titre en lettres marbrées"
+    },
+    {
+      "title": "Reçus du Centre La Promesse",
+      "category": "Identité",
+      "image": "img/recus-la-promesse.jpg",
+      "alt": "Papeterie : modèle de reçu du Centre de Diagnostic Moderne La Promesse"
+    },
+    {
+      "title": "Visuel C.E. Évangile de Paix",
+      "category": "Identité",
+      "image": "img/visuel-evangile-de-paix.jpg",
+      "alt": "Identité : logo et visuel du Centre Évangélique Évangile de Paix"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Campagne de dépistage, format vertical",
+      "video": "videos/campagne-depistage.mp4",
+      "poster": "img/apercu-depistage.jpg",
+      "alt": "Vidéo : campagne de dépistage"
+    },
+    {
+      "title": "Portes ouvertes, format 4:5",
+      "video": "videos/portes-ouvertes.mp4",
+      "poster": "img/apercu-portes-ouvertes.jpg",
+      "alt": "Vidéo : portes ouvertes"
+    }
+  ]
+}

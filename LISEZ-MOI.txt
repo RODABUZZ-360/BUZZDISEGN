@@ -1,0 +1,17 @@
+BUZZ DESIGN : site prêt à héberger
+
+Contenu : index.html (la page), le dossier img (créations) et le dossier videos.
+Gardez cette structure : index.html doit rester à la racine du dossier.
+
+Mettre en ligne gratuitement avec Netlify Drop :
+1. Décompressez ce fichier (Windows : clic droit, Extraire tout).
+2. Allez sur app.netlify.com/drop.
+3. Glissez le dossier décompressé dans la zone indiquée.
+4. Notez l’adresse en .netlify.app, puis créez un compte gratuit pour garder le site.
+
+Mettre à jour plus tard : glissez le dossier mis à jour sur la page Deploys de votre site.
+Nom de domaine : achetez-le chez un registrar, puis ajoutez-le dans Netlify (Domain management).
+Réseaux sociaux : dans index.html, cherchez SOCIAL et collez vos liens entre les guillemets.
+
+
+ADMINISTRATION : voir GUIDE_ADMIN_BUZZDISEGN.txt. Accès CMS : /admin/ (après configuration GitHub/Netlify).

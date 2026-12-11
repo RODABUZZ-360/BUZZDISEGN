@@ -1,0 +1,23 @@
+BUZZDISEGN — GUIDE DE MISE EN SERVICE DE L’ADMINISTRATION
+
+Le site conserve son design et ses médias existants. Le portfolio est désormais alimenté par content/portfolio.json.
+
+IMPORTANT : l’administration est intégrée, mais elle ne peut pas publier tant que les deux valeurs du fichier admin/config.yml ne sont pas remplacées et que l’authentification GitHub n’est pas configurée dans Netlify. Ne partage jamais un mot de passe ou un secret OAuth dans le chat.
+
+ÉTAPE 1 — Dépôt GitHub
+Dans admin/config.yml, remplace OWNER/REPOSITORY par le nom exact du dépôt (exemple de forme : compte/nom-du-depot). Remplace YOUR-NETLIFY-SITE.netlify.app par le domaine Netlify réel. Vérifie aussi la branche réelle du dépôt : main ou master.
+
+ÉTAPE 2 — Authentification GitHub via Netlify
+Dans GitHub, crée une OAuth App dans Settings > Developer settings > OAuth Apps. Homepage URL = URL publique du site Netlify. Authorization callback URL = https://api.netlify.com/auth/done.
+Dans Netlify, ouvre le projet > Project configuration > Access & security > OAuth > Authentication providers, puis installe le fournisseur GitHub avec le Client ID et le Client Secret de l’OAuth App. Ne publie jamais le Client Secret dans les fichiers du site.
+
+ÉTAPE 3 — Publication
+Envoie tout le contenu de ce dossier dans le dépôt GitHub connecté à Netlify (en conservant les dossiers et fichiers). Netlify redéploiera le site. Ouvre ensuite https://TON-DOMAINE-NETLIFY/admin/ et connecte-toi avec le compte GitHub qui a le droit d’écrire dans le dépôt.
+
+UTILISATION
+Dans l’administration, ouvre « Portfolio et vidéos » puis « Mes créations ». Ajoute/modifie/supprime une affiche ou une vidéo, puis clique sur Publish. Les fichiers média sont stockés dans img/ et videos/. Le site public recharge ensuite le contenu du fichier JSON.
+
+Photo du propriétaire et logo
+Aucun portrait ni logo n’a été ajouté ou modifié. Tu pourras ajouter ta photo et ton logo lors d’une prochaine mise à jour.
+
+Sécurité : garde l’accès au dépôt privé et n’accorde l’accès d’écriture qu’aux personnes de confiance.

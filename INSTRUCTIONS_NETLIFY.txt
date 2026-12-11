@@ -1,0 +1,20 @@
+BUZZDISEGN — VERSION PRETE POUR NETLIFY
+
+IMPORTANT : ne déplacez pas index.html seul.
+
+Après « Extraire tout », vous obtiendrez le dossier BUZZDISEGN_SITE.
+Il contient :
+- index.html
+- img/ (toutes les images)
+- videos/ (toutes les vidéos)
+- LISEZ-MOI.txt
+
+POUR PUBLIER :
+1. Ouvrez https://app.netlify.com/drop
+2. Glissez le dossier BUZZDISEGN_SITE entier dans la zone Netlify.
+   Si votre navigateur/Windows ne permet pas de déposer le dossier, ouvrez-le
+   et déposez ensemble index.html, img, videos et LISEZ-MOI.txt.
+3. Attendez la fin du déploiement, puis ouvrez le lien .netlify.app.
+
+CONSERVEZ TOUJOURS index.html, img et videos ensemble à la même racine.
+Ne renommez pas les dossiers img ou videos.
